@@ -1,3 +1,6 @@
+LLM_BASE_URL=https://api.openai.com/v1
+LLM_API_KEY=your-llm-api-key
+LLM_MODEL=gpt-4o-mini
 
 ELEVENLABS_API_KEY=your-elevenlabs-api-key
 ELEVENLABS_VOICE_ID=your-elevenlabs-voice-id
