@@ -1,0 +1,58 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local SDK path and secrets
+local.properties
+
+# APK / AAB outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Kotlin / Java
+*.class
+
+# Generated files
+generated/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Google services secrets
+google-services.json
+
+# Native debug symbols
+*.so.dbg
+*.so.sym
+
+# Android lint
+lint-results*.xml
+lint-results*.html
+
+# Room schemas if you do not export them
+schemas/
