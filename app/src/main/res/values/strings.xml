@@ -1,4 +1,6 @@
+```xml
 <resources>
-    <string name="app_name">Jarvis</string>
-    <string name="accessibility_desc">Jarvis needs accessibility access to help you operate allowed apps.</string>
+<string name="app_name">Jarvis</string>
+<string name="accessibility_desc">Jarvis needs accessibility access to help you operate allowed apps.</string>
 </resources>
+```
