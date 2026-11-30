@@ -1,0 +1,38 @@
+```yaml
+name: Build Android APK
+
+on:
+push:
+branches:
+- main
+workflow_dispatch:
+
+jobs:
+build:
+runs-on: ubuntu-latest
+
+steps:
+- name: Checkout repository
+uses: actions/checkout@v4
+
+- name: Install Flutter
+uses: subosito/flutter-action@v2
+with:
+channel: stable
+
+- name: Create Flutter project
+run: flutter create app --platforms=android --project-name my_app
+
+- name: Copy main.dart
+run: cp main.dart app/lib/main.dart
+
+- name: Build APK
+working-directory: app
+run: flutter build apk --debug
+
+- name: Upload APK
+uses: actions/upload-artifact@v4
+with:
+name: my-app-apk
+path: app/build/app/outputs/flutter-apk/app-debug.apk
+```
